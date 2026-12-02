@@ -1062,3 +1062,5 @@ our $Peeves_version = "2.96.3"; #  Add warning when try to merge multiple genome
 our $Peeves_version = "2.97"; #  Add checks to warn for unlikely looking pub merges (DC-1122)
 # 27.11.2026
 our $Peeves_version = "2.98"; #  Add extra check for supplement merges (related to DC-1122)
+# 2.12.2026
+our $Peeves_version = "2.99"; #  check_pub_merge - fixing bug and only do when P32 is filled in
