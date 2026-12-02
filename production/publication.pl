@@ -547,9 +547,11 @@ check_pub_accession_against_chado ($file, 'P11d', $g_FBrf, $P32_list, $p11d_data
 check_pub_accession_against_chado ($file, 'P26', $g_FBrf, $P32_list, $P26_data, 'pubmed', 'PubMed ID');
 check_pub_accession_against_chado ($file, 'P28', $g_FBrf, $P32_list, $P28_data, 'PMCID', 'PubMed Central ID');
 
-# new checks for unlikely looking pub merges
-check_pub_merge ($file, 'P32', $g_FBrf, $P32_list);
+# new checks for unlikely looking pub merges - only do if P32 is filled in
+if ($P32_list) {
+	check_pub_merge ($file, 'P32', $g_FBrf, $P32_list);
 
+}
 
 ### End of tests that can only be done after parsing the entire proforma. ###
 
@@ -2515,7 +2517,7 @@ sub check_pub_merge {
 		$winning_pub_data->{first_author} = $first_author;
 	} else {
 		my $winning_authors_array = chat_to_chado ('pub_authors', $winning_FBrf);
-		$winning_pub_data->{first_author} = $winning_authors_array->[0]->[0] . "\t" . (defined $winning_authors_array->[0]->[1] ? $winning_authors_array->[0]->[1] : '?.');
+		$winning_pub_data->{first_author} = (defined $winning_authors_array->[0]->[0] ? $winning_authors_array->[0]->[0] : '') . "\t" . (defined $winning_authors_array->[0]->[1] ? $winning_authors_array->[0]->[1] : '?.');
 
 	}
 
@@ -2547,7 +2549,7 @@ sub check_pub_merge {
 		# get first author 
 
 		my $losing_authors_array = chat_to_chado ('pub_authors', $losing_FBrf);
-		$losing_pub_data->{first_author} = $losing_authors_array->[0]->[0] . "\t" . (defined $losing_authors_array->[0]->[1] ? $losing_authors_array->[0]->[1] : '?.');
+		$losing_pub_data->{first_author} = (defined $losing_authors_array->[0]->[0] ? $losing_authors_array->[0]->[0] : '') . "\t" . (defined $losing_authors_array->[0]->[1] ? $losing_authors_array->[0]->[1] : '?.');
 
 		my $losing_miniref = chat_to_chado ('pub_miniref_from_id', $losing_FBrf)->[0]->[0];
 
