@@ -1321,9 +1321,8 @@ sub validate_P11d ($$$)
 	return;
     }
 
-	single_line ($file, $code, $doi, $proforma_fields{$code}) or return;
-
     $p11d_data = $doi;					# Preserve for post-check
+	single_line ($file, $code, $doi, $proforma_fields{$code}) or return;
 
 # Now we perform checks on the DOI syntax.
 
@@ -1702,8 +1701,8 @@ sub validate_P26 ($$$)
     $change = changes ($file, $code, $change);			# Call changes() to check for junk after initial !
     $pmid = trim_space_from_ends ($file, $code, $pmid);
     $pmid eq '' and return;					# Absence of data is always permissible.
-	single_line ($file, $code, $pmid, $proforma_fields{$code}) or return;
     $P26_data = $pmid;  # preserve for checks after whole proforma has been checked
+	single_line ($file, $code, $pmid, $proforma_fields{$code}) or return;
     $pmid =~ /^[1-9]\d{7}$/ or report ($file, "%s: Most PubMed id's have 8 digits, are you sure '%s' is a valid id?", $code, $pmid);
 
     if ($g_FBrf)
@@ -2456,6 +2455,8 @@ sub check_pub_accession_against_chado {
 # for existing publications, check that the FBrf the accession is associated with in chado is the same as the FBrf in P22 (and warn if not).
 
 	my ($file, $code, $FBrf, $P32_list, $accession, $type, $label) = @_;
+
+	return if !defined $accession || $accession eq '' || index ($accession, "\n") >= 0;
 
 	my $chado_ref = chat_to_chado ('accession_pub', $accession, $type);
 
