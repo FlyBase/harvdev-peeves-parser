@@ -2,7 +2,7 @@
 
 ### Multiple values allowed:
 
-No.
+No - Implemented (using 'single_line' in validate_P26)
 
 ### !c Applicable:
 
@@ -62,4 +62,4 @@ Further information about PubMed and PMIDs may be found at http://www.ncbi.nlm.n
 
 ### Updated:
 
-gm240313.
+ct261209.

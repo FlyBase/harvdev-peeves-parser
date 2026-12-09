@@ -142,6 +142,15 @@ sub set_up_chado_queries ()
 							 	  AND dbxref.db_id=db.db_id
 								  AND db.name=?;');
 
+    $prepared_queries{'pub_current_accession'} = $chado->prepare ('SELECT dbxref.accession
+								  FROM pub, pub_dbxref, dbxref, db
+								  WHERE pub.uniquename=? 
+								  AND pub.pub_id=pub_dbxref.pub_id
+								  AND pub_dbxref.is_current = \'t\'
+								  AND pub_dbxref.dbxref_id=dbxref.dbxref_id
+							 	  AND dbxref.db_id=db.db_id
+								  AND db.name=?;');
+
 # get the pub associated with a given accession
     $prepared_queries{'accession_pub'}	      = $chado->prepare ('SELECT pub.uniquename
 								  FROM pub, pub_dbxref, dbxref, db

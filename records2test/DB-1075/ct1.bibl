@@ -1,0 +1,10 @@
+! PUBLICATION PROFORMA                   Version 48:  21 May 2018
+!
+! P22.  FlyBase reference ID (FBrf) or "new"  *U :FBrf0195187
+! P11d. DOI                                           :10.1126/science.1137931
+10.4161/fly.4561
+! P26.  PubMed ID                *M :17363675
+17363676
+! P19.  Internal notes                   *H :??DB-1075 test: multi-line P11d and P26 should be rejected by single_line
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!! END OF RECORD FOR THIS PUBLICATION !!!!!!!!!!!!!!!!!!!!

@@ -1,0 +1,7 @@
+! PUBLICATION PROFORMA                   Version 48:  21 May 2018
+!
+! P22.  FlyBase reference ID (FBrf) or "new"  *U :FBrf0195187
+! P11d. DOI                                           :10.4161/fly.4561
+! P19.  Internal notes                   *H :??DB-1075 test: single-line P11d without !c on FBrf0195187 should warn against existing current DOI in Chado
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!! END OF RECORD FOR THIS PUBLICATION !!!!!!!!!!!!!!!!!!!!

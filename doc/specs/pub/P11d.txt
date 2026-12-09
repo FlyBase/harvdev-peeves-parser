@@ -2,7 +2,7 @@
 
 ### Multiple values allowed:
 
-No.
+No - Implemented (using 'single_line' in validate_P11d)
 
 ### !c Applicable:
 
@@ -85,4 +85,4 @@ Do not include the 'doi:' prefix here.  e.g. not 'doi:10.1016/j.gene.2005.11.020
 
 ### Updated:
 
-gm240313.
+ct261209.
