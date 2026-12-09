@@ -1,6 +1,6 @@
 #!/usr/bin/perl -w
 
-our $Peeves_version = "2.99"; #  check_pub_merge - fixing bug and only do when P32 is filled in
+our $Peeves_version = "2.100"; #  enforce single_line on P11d/P26 and check current DOI/pubmed/PMCID rows (DB-1075)
 
 =head2 Version
 

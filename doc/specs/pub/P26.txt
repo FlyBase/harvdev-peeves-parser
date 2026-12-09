@@ -2,7 +2,7 @@
 
 ### Multiple values allowed:
 
-No.
+No - Implemented (using 'single_line' in validate_P26)
 
 ### !c Applicable:
 
