@@ -3019,6 +3019,7 @@ sub process_field_data {
 		'P19' => ' for a new publication',
 		'P30' => ' for a new publication',
 		'P31' => ' for a new publication',
+		'SF4g' => ', if you need to correct sequence data already in chado, simply add the correct sequence in this field without plingc (see SF4g curation manual for more details)',
 
 	);
 

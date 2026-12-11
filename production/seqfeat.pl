@@ -198,7 +198,7 @@ FIELD:
 	elsif ($field =~ /^(.*?)\s+(SF4g)\..*? :(.*)/s)
 	{
 	    check_dups ($file, $2, $field, \%proforma_fields, \%dup_proforma_fields, $primary_symbol_list, $can_dup{$2} ? 1 : 0);
-		process_field_data ($file, $hash_entries, $1, '1', $2, $3, \%proforma_fields, '1');
+		process_field_data ($file, $hash_entries, $1, '0', $2, $3, \%proforma_fields, '1');
 	}
 	elsif ($field =~ /^(.*?)\s+(SF4c)\..*? :(.*)/s)
 	{

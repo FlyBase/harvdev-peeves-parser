@@ -1066,3 +1066,5 @@ our $Peeves_version = "2.98"; #  Add extra check for supplement merges (related 
 our $Peeves_version = "2.99"; #  check_pub_merge - fixing bug and only do when P32 is filled in
 # 9.12.2026
 our $Peeves_version = "2.100"; #  enforce single_line on P11d/P26 and check current DOI/pubmed/PMCID rows (DB-1075)
+# 11.12.2206
+our $Peeves_version = "2.101"; #  SF4g: correcting plingc status and adding curator hint for how to correct data (DC-1123)
