@@ -7,7 +7,7 @@ No (implemented)
 
 ### !c Applicable:
 
-Yes (implemented)
+No (implemented)
 
 
 ### Inclusion essential:
@@ -40,4 +40,4 @@ No within field format checks implemented yet.
 
 ### Updated:
 
-gm170123.
+gm261112.

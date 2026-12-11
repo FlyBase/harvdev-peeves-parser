@@ -1,6 +1,6 @@
 #!/usr/bin/perl -w
 
-our $Peeves_version = "2.100"; #  enforce single_line on P11d/P26 and check current DOI/pubmed/PMCID rows (DB-1075)
+our $Peeves_version = "2.101"; #  SF4g: correcting plingc status and adding curator hint for how to correct data (DC-1123)
 
 =head2 Version
 
